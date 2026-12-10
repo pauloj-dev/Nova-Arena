@@ -21,15 +21,15 @@
     "@nova/email": "workspace:*",
     "@nova/engine": "workspace:*",
     "@nova/schemas": "workspace:*",
-    "@upstash/qstash": "^2.12.2",
-    "@upstash/ratelimit": "^2.2.1",
-    "@upstash/redis": "^1.41.0",
+    "@upstash/qstash": "^2.13.0",
+    "@upstash/ratelimit": "^2.2.4",
+    "@upstash/redis": "^1.41.1",
     "@vercel/blob": "^2.9.0",
     "@vercel/edge-config": "^1.5.1",
     "ably": "^2.30.0",
-    "botid": "^1.5.13",
-    "hono": "^4.13.21",
-    "jose": "^6.2.18",
+    "botid": "^1.5.14",
+    "hono": "^4.13.23",
+    "jose": "^6.3.0",
     "web-push": "^4.0.0",
     "zod": "^4.6.7"
   },
@@ -37,8 +37,8 @@
     "@nova/config": "workspace:*",
     "@types/node": "^26.6.11",
     "@types/web-push": "^3.6.4",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
