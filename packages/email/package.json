@@ -14,15 +14,15 @@
   },
   "devDependencies": {
     "@nova/config": "workspace:*",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@react-email/components": "^1.0.12",
-    "@react-email/render": "^2.3.1",
+    "@react-email/render": "^2.3.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   }
